@@ -1,0 +1,6 @@
+Date,Category,Sales,Units
+2023-01-01,Tech,500.0,5
+2023-01-01,Tech,500.0,5
+2023-01-02,Furniture,150.0,2
+2023-01-03,Tech,,10
+,Furniture,300.0,3
